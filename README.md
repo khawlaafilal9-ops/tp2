@@ -1,2 +1,1 @@
-# TP2 Git et GitHub
-Projet collaboratif réalisé pour apprendre l'utilisation de Git et GitHub.
+modification sur la branche new pour tp 3
